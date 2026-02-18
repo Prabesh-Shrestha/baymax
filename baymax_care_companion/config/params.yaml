@@ -1,0 +1,9 @@
+baymax_filter_node:
+  ros__parameters:
+    window_size: 10
+
+baymax_triage_node:
+  ros__parameters:
+    hr_low: 55.0
+    hr_high: 120.0
+    spo2_low: "92.0"
