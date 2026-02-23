@@ -122,7 +122,7 @@ You must submit:
 
 1. A corrected version of the repository.
 2. A written report: `DEBUG_REPORT.md`
-3. Required screenshots (see below).
+3. Required screen recoreded video of the code functioning when running the command.  
 
 ---
 
